@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>NEW SITE</title>
+    <link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<h1> NEW SITE</h1>
+
+<div class="produtos">
+
+    <div class="item">
+        <h2>Luva Maximus</h2>
+        <p>R$ 299</p>
+        <button onclick="adicionar('Luva Maximus', 299)">Comprar</button>
+    </div>
+
+    <div class="item">
+        <h2>Luva Naja</h2>
+        <p>R$ 499</p>
+        <button onclick="adicionar('Luva Naja', 499)">Comprar</button>
+    </div>
+
+    <div class="item">
+        <h2>Luva Venon</h2>
+        <p>R$ 199</p>
+        <button onclick="adicionar('Luva Venon', 199)">Comprar</button>
+    </div>
+
+</div>
+
+<h2>Carrinho</h2>
+<ul id="carrinho"></ul>
+
+<h3>Total: R$ <span id="total">0</span></h3>
+
+<button onclick="limparCarrinho()"> Limpar Carrinho</button>
+
+<script src="site.js"></script>
+<h2>Login</h2>
+
+<input id="usuario" placeholder="Usuário">
+<input id="senha" type="password" placeholder="Senha">
+
+<button onclick="login()">Entrar</button>
+
+</body>
+</html>
